@@ -9,9 +9,11 @@ void main(List<String> arguments) {
   String? rangeUserInput = stdin.readLineSync();
 
   if(userNumber != null && rangeUserInput != null){
+    // type conversion
     int intUserNumber = int.parse(userNumber);
     int intRangeUserInput = int.parse(rangeUserInput);
-    
+
+    // multiplicationTable function calling
     print('Multiplication of $userNumber till $rangeUserInput:');
     multiplicationTable(intUserNumber,intRangeUserInput);
   }  else if(userNumber == null || userNumber.isEmpty){
